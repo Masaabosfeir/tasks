@@ -1,0 +1,27 @@
+.list{
+    background-color: black;
+}
+/* .number{
+    background-color: rgb(24, 150, 182);
+    color:white;
+    width:35px;
+    height:35px;
+    text-align: center; */
+/* } */
+
+.text{
+    font-size: larger;
+    color:white;
+    margin-left: 50px;
+}
+.m{
+    color:white;
+    display: flex;
+    flex-direction: row;
+   
+} 
+.address{
+    width: 60px;
+    height:35px;
+    color:white;
+}

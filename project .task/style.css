@@ -1,0 +1,82 @@
+.title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to right, red, orange, yellow, green, blue, indigo, violet);
+    color: transparent;
+    background-clip: text;
+    font-size: 80px;
+}
+.cards{
+display: flex;
+justify-content: center;
+padding:115px;
+height:1000vh;
+gap:50px ;
+
+}
+.card1{
+width:250px;
+height:430px;
+background-color: rgb(5, 14, 95);
+border-radius:20px;
+
+}
+.card2{
+width:250px;
+height:430px;
+background-color: rgb(5, 14, 95);
+border-radius:8px;
+}
+.card3{
+width:250px;
+height:430px;
+background-color: rgb(5, 14, 95);
+border-radius:8px;
+}
+.photo{
+    width:100px;
+    height:100px;
+    border:10px solid #f8f3f8;
+    border-radius:50%;
+    outline:8px solid rgb(79, 81, 218);
+    margin-left:65px;
+    margin-top:75px;
+}
+.title1{
+    color:white;
+    margin-left:80px;
+    margin: top 79px;
+    font-size: xx-large;
+}
+.title2{
+     color:white;
+    margin-left:70px;
+    margin: top 79px;
+    font-size: xx-large;
+}
+.title3{
+     color: rgb(242, 243, 243);
+    margin-left:70px;
+    margin: top 79px;
+    font-size: xx-large;
+}
+.text1{
+  color: rgb(247, 250, 249);
+    margin-left:95px;
+    margin: top 87px;
+    font-size: x-large;
+}
+.text2{
+    color: rgb(247, 250, 249);
+    margin-left:65px;
+    margin: top 79px;
+    font-size: x-large;
+}
+.text3{
+     color: rgb(247, 250, 249);
+    margin-left:65px;
+    margin: top 79px;
+    font-size: x-large;
+}
+
